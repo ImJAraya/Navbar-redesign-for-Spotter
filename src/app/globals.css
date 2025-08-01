@@ -1,6 +1,8 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap');
 
-:root {
+
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -17,10 +19,50 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: 0 0 2px rgba(0,0,0,0.1);
+}
+
+.dot--teal {
+  background-color: #1abc9c;
+}
+
+.dot--red {
+  background-color: #ec1d5c;
+  position: relative;
+  left: 20px; 
+  top: -15px; 
+  z-index: 2;
+}
+
+.dot--white {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  z-index: 1;
+  
+}
+
+.logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;      
+  font-size: 1.8rem;     
+  letter-spacing: 0.01em;
+  color: #fff;           
 }
